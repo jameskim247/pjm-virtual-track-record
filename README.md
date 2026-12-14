@@ -12,7 +12,7 @@ January 1, 2019 to December 5, 2026 · 2,896 daily observations · USD
 
 Hypothetical paper simulation at 5× scale after modeled costs. Awards scale proportionally at unchanged prices. No executed trades or verified capacity.
 
-**Forward paper record** · First scheduled delivery December 15, 2026
+**Forward paper dates through 2026-12-15** · 0 priced · 1 pending · 0 missed
 
 ### Annualized daily P&L Sharpe
 
