@@ -8,7 +8,7 @@ January 1, 2019 to December 5, 2026 · 2,896 daily observations · USD
 
 | Portfolio | Modeled net P&L | Maximum modeled drawdown |
 |---|---:|---:|
-| **PJM Virtuals · 5×** | **$6,813,916** | **$192,963** |
+| **PJM Virtuals · 5×** | **$7,157,848** | **$201,759** |
 
 Hypothetical paper simulation at 5× scale after modeled costs. Awards scale proportionally at unchanged prices. No executed trades or verified capacity.
 
@@ -16,23 +16,23 @@ Hypothetical paper simulation at 5× scale after modeled costs. Awards scale pro
 
 ### Annualized daily P&L Sharpe
 
-**4.344** for January 1, 2024 to November 30, 2026 (1,065 calendar days) · **3.055** for the full record.
+**4.376** for January 1, 2024 to November 30, 2026 (1,065 calendar days) · **3.228** for the full record.
 
 ### Annual results
 
 | Period | Modeled net P&L | Sharpe | Maximum drawdown |
 |---|---:|---:|---:|
-| 2019 | $16,274 | 0.207 | $72,978 |
-| 2020 | $100,764 | 1.641 | $34,885 |
-| 2021 | $463,785 | 3.593 | $105,723 |
-| 2022 | $649,954 | 3.251 | $53,500 |
-| 2023 | $630,478 | 1.891 | $151,765 |
-| 2024 | $1,325,453 | 4.133 | $94,648 |
-| 2025 | $893,706 | 3.273 | $192,963 |
-| 2026 through December 5 | $2,733,503 | 5.587 | $149,723 |
-| **Full record** | **$6,813,916** | **3.055** | **$192,963** |
+| 2019 | $30,804 | 0.313 | $72,978 |
+| 2020 | $112,223 | 1.745 | $33,768 |
+| 2021 | $471,926 | 3.682 | $95,846 |
+| 2022 | $963,017 | 4.115 | $79,215 |
+| 2023 | $570,718 | 1.999 | $149,567 |
+| 2024 | $1,336,625 | 4.167 | $96,344 |
+| 2025 | $926,563 | 3.360 | $201,759 |
+| 2026 through December 5 | $2,745,973 | 5.587 | $149,644 |
+| **Full record** | **$7,157,848** | **3.228** | **$201,759** |
 
-The historical simulation ends December 5, 2026. December 6–14 are outside the record. Pending and missed dates are excluded. Sharpe uses √365 and includes 327 historical zero-order dates, including data gaps. Annual drawdowns reset each January.
+The revised historical simulation through December 5, 2026 uses reconstructed inputs on 327 dates. December 6–14 are outside the record. Forward paper results begin with December 15. Coverage flags estimates and standby orders. Pending and missed dates are excluded. Sharpe uses √365. Annual drawdowns reset each January.
 
 ## Data and verification
 
