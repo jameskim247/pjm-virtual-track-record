@@ -1,0 +1,31 @@
+# CurrentIQ | PJM Virtual Trading
+
+Jan 1, 2023 to Dec 7, 2026 · 1,437 daily observations  
+Simulated P&L in USD after modeled costs.
+
+[Investor brief (PDF)](currentiq-pjm-investor-brief.pdf) · [Repository](../../README.md)
+
+| Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
+|---:|---:|---:|---:|
+| **$5,573,370** | **3.866** | **-$201,759** | **-$47,884** |
+
+![Cumulative P&L and drawdown](assets/performance.svg)
+
+## Annual results
+
+| Year | P&L | Maximum drawdown | Worst day |
+|---|---:|---:|---:|
+| 2023 | $570,718 | -$149,567 | -$37,625 |
+| 2024 | $1,336,625 | -$96,344 | -$46,694 |
+| 2025 | $926,563 | -$201,759 | -$47,884 |
+| 2026 | $2,739,464 | -$149,644 | -$45,389 |
+
+## Risk
+
+Market prices, liquidity and execution costs can change results. Losses can exceed the drawdown shown.
+
+Only reported amounts enter totals. Blank values are unavailable. Estimates may be revised. Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
+
+## Data
+
+[Daily](../core/daily.csv) · [Weekly](../core/weekly.csv) · [Monthly](../core/monthly.csv) · [Annual](../core/summary.csv)
