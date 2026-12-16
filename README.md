@@ -1,13 +1,13 @@
 # CurrentIQ | PJM Virtual Trading
 
-Jan 1, 2023 to Dec 8, 2026 · 1,438 daily observations  
+Jan 1, 2023 to Dec 10, 2026 · 1,440 daily observations  
 Simulated P&L in USD after modeled costs.
 
 [Investor brief (PDF)](data/docs/currentiq-pjm-investor-brief.pdf) · [Investor overview](data/docs/pjm-investor-overview.md)
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$5,568,381** | **3.861** | **-$201,759** | **-$47,884** |
+| **$5,594,312** | **3.875** | **-$201,759** | **-$47,884** |
 
 ![Cumulative P&L and drawdown](data/docs/assets/performance.svg)
 
@@ -18,7 +18,7 @@ Simulated P&L in USD after modeled costs.
 | 2023 | $570,718 | -$149,567 | -$37,625 |
 | 2024 | $1,336,625 | -$96,344 | -$46,694 |
 | 2025 | $926,563 | -$201,759 | -$47,884 |
-| 2026 | $2,734,475 | -$149,644 | -$45,389 |
+| 2026 | $2,760,405 | -$149,644 | -$45,389 |
 
 ## Coverage
 
