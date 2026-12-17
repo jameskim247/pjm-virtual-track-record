@@ -1,13 +1,17 @@
 # CurrentIQ | PJM Virtual Trading
 
-Jan 1, 2023 to Dec 10, 2026 · 1,440 daily observations  
-Simulated P&L in USD after modeled costs.
+Jan 1, 2023 to Dec 15, 2026 · 1,445 daily observations  
+Simulated net P&L in USD includes provisional estimates.
+
+**Provisional net P&L within 2026-12-11 through 2026-12-15.** Pending charges use prior published rates. The latest reserve date used for these estimates is 2026-12-10. Dates before December 15, 2026 are retrospective simulations. Subsequent dates are paper results. Estimates affect totals, Sharpe and drawdowns.
+
+In the CSV files, `provisional` flags estimates and `partial_provisional` also flags missing days. Reported day counts include estimates.
 
 [Investor brief (PDF)](currentiq-pjm-investor-brief.pdf) · [Repository](../../README.md)
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$5,594,312** | **3.875** | **-$201,759** | **-$47,884** |
+| **$5,588,484** | **3.862** | **-$201,759** | **-$47,884** |
 
 ![Cumulative P&L and drawdown](assets/performance.svg)
 
@@ -18,7 +22,7 @@ Simulated P&L in USD after modeled costs.
 | 2023 | $570,718 | -$149,567 | -$37,625 |
 | 2024 | $1,336,625 | -$96,344 | -$46,694 |
 | 2025 | $926,563 | -$201,759 | -$47,884 |
-| 2026 | $2,760,405 | -$149,644 | -$45,389 |
+| 2026 | $2,754,577 | -$149,644 | -$45,389 |
 
 ## Coverage
 
@@ -28,7 +32,7 @@ Blank amounts are pending and excluded from totals. A zero is a reported result.
 
 Market prices, liquidity and execution costs can change results. Losses can exceed the drawdown shown.
 
-Partial totals use reported days only. Blanks are pending. Estimates may be revised. Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
+Dec 11 to Dec 15, 2026 includes provisional net estimates. Verified charges will replace estimates. Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
 
 ## Data
 
