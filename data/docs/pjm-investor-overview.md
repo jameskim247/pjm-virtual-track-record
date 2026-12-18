@@ -3,7 +3,7 @@
 Jan 1, 2023 to Dec 16, 2026 · 1,446 daily observations  
 Simulated net P&L in USD includes provisional estimates.
 
-**Provisional net P&L within 2026-12-14 through 2026-12-16.** Pending charges use prior published rates. The latest reserve date used for these estimates is 2026-12-13. Dates before December 15, 2026 are retrospective simulations. Subsequent dates are paper results. Estimates affect totals, Sharpe and drawdowns.
+**Provisional net P&L within 2026-12-15 through 2026-12-16.** Pending charges use prior published rates. The latest reserve date used for these estimates is 2026-12-13. Dates before December 15, 2026 are retrospective simulations. Subsequent dates are paper results. Estimates affect totals, Sharpe and drawdowns.
 
 In the CSV files, `provisional` flags estimates and `partial_provisional` also flags missing days. Reported day counts include estimates.
 
@@ -11,7 +11,7 @@ In the CSV files, `provisional` flags estimates and `partial_provisional` also f
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$5,601,800** | **3.870** | **-$201,759** | **-$47,884** |
+| **$5,601,550** | **3.870** | **-$201,759** | **-$47,884** |
 
 ![Cumulative P&L and drawdown](assets/performance.svg)
 
@@ -22,7 +22,7 @@ In the CSV files, `provisional` flags estimates and `partial_provisional` also f
 | 2023 | $570,718 | -$149,567 | -$37,625 |
 | 2024 | $1,336,625 | -$96,344 | -$46,694 |
 | 2025 | $926,563 | -$201,759 | -$47,884 |
-| 2026 | $2,767,894 | -$149,644 | -$45,389 |
+| 2026 | $2,767,643 | -$149,644 | -$45,389 |
 
 ## Coverage
 
@@ -32,7 +32,7 @@ Blank amounts are pending and excluded from totals. A zero is a reported result.
 
 Market prices, liquidity and execution costs can change results. Losses can exceed the drawdown shown.
 
-Dec 14 to Dec 16, 2026 includes provisional net estimates. Verified charges will replace estimates. Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
+Dec 15 to Dec 16, 2026 includes provisional net estimates. Verified charges will replace estimates. Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
 
 ## Data
 
