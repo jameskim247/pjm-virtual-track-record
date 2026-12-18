@@ -8,7 +8,7 @@ Simulated P&L in USD.
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$5,602,731** | **3.869** | **-$201,759** | **-$47,884** |
+| **$5,872,626** | **4.055** | **-$188,528** | **-$47,687** |
 
 ![Cumulative P&L and drawdown](assets/performance.svg)
 
@@ -16,10 +16,12 @@ Simulated P&L in USD.
 
 | Year | P&L | Sharpe | Max drawdown | Worst day | Required capital | ROC |
 |---|---:|---:|---:|---:|---:|---:|
-| 2023 | $570,718.21 | 1.999 | -$149,567 | -$37,625 | — | — |
-| 2024 | $1,336,624.85 | 4.167 | -$96,344 | -$46,694 | — | — |
-| 2025 | $926,563.47 | 3.360 | -$201,759 | -$47,884 | — | — |
-| 2026 YTD | $2,768,824.77 | 5.520 | -$149,644 | -$45,389 | — | — |
+| 2023 | $629,144.19 | 2.203 | -$124,348 | -$37,426 | $1,276,057.18 | 51.81% |
+| 2024 | $1,413,096.96 | 4.404 | -$93,100 | -$46,524 | $666,246.76 | 217.76% |
+| 2025 | $996,504.83 | 3.613 | -$188,528 | -$47,687 | $1,354,551.23 | 76.89% |
+| 2026 YTD | $2,833,879.73 | 5.650 | -$146,120 | -$45,191 | $1,463,141.09 | 199.64% |
+
+Capital includes operating cash and a risk reserve. ROC includes 4% annual interest on available cash.
 
 Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
 
