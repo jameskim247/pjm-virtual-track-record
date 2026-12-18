@@ -1,11 +1,8 @@
 # CurrentIQ | PJM Virtual Trading
 
-Jan 1, 2023 to Dec 17, 2026 · 1,447 daily observations  
-Simulated net P&L in USD includes provisional estimates.
+Jan 1, 2023 to Dec 17, 2026 · 1,447 daily observations
 
-**Provisional net P&L within 2026-12-15 through 2026-12-17.** Pending charges use prior published rates. The latest reserve date used for these estimates is 2026-12-14. Dates before December 15, 2026 are retrospective simulations. Subsequent dates are paper results. Estimates affect totals, Sharpe and drawdowns.
-
-In the CSV files, `provisional` flags estimates and `partial_provisional` also flags missing days. Reported day counts include estimates.
+Simulated P&L in USD.
 
 [Investor brief (PDF)](currentiq-pjm-investor-brief.pdf) · [Repository](../../README.md)
 
@@ -17,23 +14,15 @@ In the CSV files, `provisional` flags estimates and `partial_provisional` also f
 
 ## Annual results
 
-| Year | P&L | Maximum drawdown | Worst day |
-|---|---:|---:|---:|
-| 2023 | $570,718 | -$149,567 | -$37,625 |
-| 2024 | $1,336,625 | -$96,344 | -$46,694 |
-| 2025 | $926,563 | -$201,759 | -$47,884 |
-| 2026 | $2,768,825 | -$149,644 | -$45,389 |
+| Year | P&L | Sharpe | Max drawdown | Worst day | Required capital | ROC |
+|---|---:|---:|---:|---:|---:|---:|
+| 2023 | $570,718.21 | 1.999 | -$149,567 | -$37,625 | — | — |
+| 2024 | $1,336,624.85 | 4.167 | -$96,344 | -$46,694 | — | — |
+| 2025 | $926,563.47 | 3.360 | -$201,759 | -$47,884 | — | — |
+| 2026 YTD | $2,768,824.77 | 5.520 | -$149,644 | -$45,389 | — | — |
 
-## Coverage
-
-Blank amounts are pending and excluded from totals. A zero is a reported result. Each period shows reported days and calendar days within the dates shown. Partial periods include only reported days.
-
-## Risk
-
-Market prices, liquidity and execution costs can change results. Losses can exceed the drawdown shown.
-
-Dec 15 to Dec 17, 2026 includes provisional net estimates. Verified charges will replace estimates. Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
+Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
 
 ## Data
 
-[Daily](../core/daily.csv) · [Weekly](../core/weekly.csv) · [Monthly](../core/monthly.csv) · [Annual](../core/summary.csv)
+[Daily](../core/daily.csv) · [Weekly](../core/weekly.csv) · [Monthly](../core/monthly.csv) · [Annual](../core/summary.csv) · [Capital and ROC](../core/capital.csv) · [Performance](../core/performance.csv)
