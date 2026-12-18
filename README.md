@@ -17,16 +17,20 @@ In the CSV files, `provisional` flags estimates and `partial_provisional` also f
 
 ## Annual results
 
-| Year | P&L | Maximum drawdown | Worst day |
-|---|---:|---:|---:|
-| 2023 | $570,718 | -$149,567 | -$37,625 |
-| 2024 | $1,336,625 | -$96,344 | -$46,694 |
-| 2025 | $926,563 | -$201,759 | -$47,884 |
-| 2026 | $2,767,894 | -$149,644 | -$45,389 |
+| Year | P&L | Maximum drawdown | Worst day | Required capital | ROC |
+|---|---:|---:|---:|---:|---:|
+| 2023 | $570,718 | -$149,567 | -$37,625 | Pending | Pending |
+| 2024 | $1,336,625 | -$96,344 | -$46,694 | Pending | Pending |
+| 2025 | $926,563 | -$201,759 | -$47,884 | Pending | Pending |
+| 2026 | $2,767,894 | -$149,644 | -$45,389 | Pending | Pending |
 
 ## Coverage
 
 Blank amounts are pending and excluded from totals. A zero is a reported result. Each period shows reported days and calendar days within the dates shown. Partial periods include only reported days.
+
+Required capital covers operating needs plus twice maximum drawdown. ROC includes 4% annual interest on available cash. Trading P&L excludes interest.
+
+Simulated fills exclude own-price impact. Executable depth remains unverified. Nodal congestion and simultaneous awards can limit actual execution.
 
 ## Risk
 
