@@ -1,30 +1,46 @@
-# CurrentIQ | PJM Virtual Trading
+# CurrentIQ · PJM Virtual Trading
 
-Jan 1, 2023 to Dec 20, 2026 · 1,450 daily observations
+PJM virtual bids and offers trade the difference between day-ahead and real-time prices at a location.
 
-Simulated P&L in USD. Includes estimates pending ISO updates. See daily records.
+**Simulated results · January 1, 2023 – November 30, 2026 · 1,430 days**  
+After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
-[Investor brief (PDF)](data/docs/currentiq-pjm-investor-brief.pdf) · [Investor overview](data/docs/pjm-investor-overview.md)
+[One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
 
-| Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
-|---:|---:|---:|---:|
-| **$5,903,082** | **4.071** | **-$188,528** | **-$47,687** |
+## Results
 
-![Cumulative P&L and drawdown](data/docs/assets/performance.svg)
+| Choice | P&L / year | Sharpe | ROC | Max drawdown | Worst day | Positive months |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **[Balanced](data/strategies/balanced/daily.csv)** | $2.08M | 4.33 | 80.4% | -7.6% | -$112K | 43 / 47 |
+| **[Long](data/strategies/long/daily.csv)** | $2.28M | 3.94 | 75.2% | -6.1% | -$149K | 38 / 47 |
+| [Short](data/strategies/short/daily.csv) | $1.05M | 2.76 | 46.1% | -13.2% | -$216K | 38 / 47 |
 
-## Annual results
+P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured against modeled funding. The first two rows lead the full-period ranking.
 
-| Year | P&L | Sharpe | Max drawdown | Worst day | Required capital | ROC |
-|---|---:|---:|---:|---:|---:|---:|
-| 2023 | $629,144.19 | 2.203 | -$124,348 | -$37,426 | $1,276,057.18 | 51.81% |
-| 2024 | $1,413,096.96 | 4.404 | -$93,100 | -$46,524 | $666,246.76 | 217.76% |
-| 2025 | $996,504.83 | 3.613 | -$188,528 | -$47,687 | $1,354,551.23 | 76.89% |
-| 2026 YTD | $2,864,335.76 | 5.685 | -$146,120 | -$45,191 | $1,463,141.09 | 201.80% |
+![Cumulative simulated trading P&L and drawdown for Balanced and Long](assets/performance.png)
 
-Capital includes operating cash and a risk reserve. ROC includes 4% annual interest on available cash.
+## Trading P&L by year
 
-Sharpe uses daily P&L and sample volatility, annualized by √365. Annual drawdowns reset each January.
+| Choice | 2023 | 2024 | 2025 | 2026 to Nov 30 | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Balanced | $1,133,002 | $2,141,918 | $1,652,712 | $3,208,333 | $8,135,965 |
+| Long | $1,082,422 | $2,088,648 | $1,559,665 | $4,206,520 | $8,937,255 |
+| Short | $506,771 | $1,354,367 | $1,228,658 | $1,010,968 | $4,100,766 |
 
-## Data
+Dollar results cover only the dates shown. Individual years are not annualized. Actual nodal depth, bid awards and uplift can differ from the modeled amounts.
 
-[Daily](data/core/daily.csv) · [Weekly](data/core/weekly.csv) · [Monthly](data/core/monthly.csv) · [Annual](data/core/summary.csv) · [Capital and ROC](data/core/capital.csv) · [Performance](data/core/performance.csv)
+## Daily P&L correlation
+
+| Strategy | Balanced | Long | Short |
+| :--- | ---: | ---: | ---: |
+| Balanced | — | +0.89 | +0.63 |
+| Long | +0.89 | — | +0.46 |
+| Short | +0.63 | +0.46 | — |
+
+The alternatives share market exposure. Combining them would require a separate auction and funding analysis. Low average correlation can coexist with large losses on the same day.
+
+## Hosting a strategy or portfolio
+
+[Contact James Kim, PhD](mailto:info@currentiq.app) to evaluate a complete strategy or portfolio at your desk’s proposed size. A smaller pilot requires its own execution and funding review.
+
+Historical simulations do not establish achievable fills or future returns. [CurrentIQ](https://currentiq.app/)
