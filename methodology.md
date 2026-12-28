@@ -22,7 +22,7 @@ For the reference size, operating funding is the greater of a $1M planning floor
 
 | Choice | Operating | Reserve | Funding | Adverse P&L / year | Adverse Sharpe | Adverse ROC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Balanced | $2,191,306 | $392,638 | $2,583,944 | $1,126,735 | 2.87 | 42.20% |
+| Balanced | $2,191,306 | $392,638 | $2,583,944 | $1,126,734 | 2.87 | 42.20% |
 | Long | $2,666,752 | $368,302 | $3,035,054 | $1,227,051 | 2.66 | 38.11% |
 | Short | $1,668,655 | $599,730 | $2,268,384 | $418,179 | 1.24 | 17.29% |
 
