@@ -28,7 +28,7 @@ One row per operating date. The two running measures continue across calendar ye
 
 ```csv
 date,pnl,cumulative_pnl,drawdown,decision_id
-2026-12-29,7104.410000,8177812.073393,-35597.720000,22481852cf7b5615a674ff3ca13a5808c0888d00d46ba493c78db53d7dd6f075
+2026-12-29,7104.310000,8177811.973393,-35597.820000,22481852cf7b5615a674ff3ca13a5808c0888d00d46ba493c78db53d7dd6f075
 ```
 
 | Column | Meaning |
@@ -52,11 +52,11 @@ period_start,period_end,days,calendar_days,pnl,max_drawdown,worst_day,positive_d
 
 ## 3. Monthly · 48 rows
 
-Each row covers a calendar month. December 2026 recorded **41,847.27 USD** over 29 days. Of those, 17 were profitable.
+Each row covers a calendar month. December 2026 recorded **41,847.17 USD** over 29 days. Of those, 17 were profitable.
 
 ```csv
 period_start,period_end,days,calendar_days,pnl,max_drawdown,worst_day,positive_days
-2026-12-01,2026-12-29,29,31,41847.270000,-55532.020000,-39205.320000,17
+2026-12-01,2026-12-29,29,31,41847.170000,-55532.020000,-39205.320000,17
 ```
 
 ### Columns shared by weekly and monthly files
@@ -80,7 +80,7 @@ One row per calendar year, through December 29, 2026. The first row starts on Ja
 
 ```csv
 year,period_start,period_end,days,calendar_days,pnl,max_drawdown,worst_day,sharpe,positive_months,months
-2026,2026-01-01,2026-12-29,363,365,3250180.050000,-77610.790000,-43757.830000,5.0653,11,12
+2026,2026-01-01,2026-12-29,363,365,3250179.950000,-77610.790000,-43757.830000,5.0653,11,12
 ```
 
 The date bounds, day counts, P&L, drawdown and worst day use the definitions above. These additional fields describe performance within each year.
@@ -98,7 +98,7 @@ The full-period summary used in the headline comparison. This file uses the comp
 
 ```csv
 period_start,period_end,days,total_pnl,annualized_pnl,sharpe,annualized_roc_pct,max_drawdown,max_drawdown_pct,worst_day,positive_months,months
-2023-01-01,2026-12-29,1459,8177812.073393,2045854.288409,4.2889,79.1756,-196319.240000,-7.5977,-111932.460000,44,48
+2023-01-01,2026-12-29,1459,8177811.973393,2045854.263392,4.2889,79.1756,-196319.240000,-7.5977,-111932.460000,44,48
 ```
 
 | Column | Meaning |
