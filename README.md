@@ -2,7 +2,7 @@
 
 PJM virtual bids and offers trade the difference between day-ahead and real-time prices at a location.
 
-**Simulated results · January 1, 2023 – December 29, 2026 · 1,459 days**  
+**Simulated results · January 1, 2023 – December 30, 2026 · 1,460 days**  
 After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
 [One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
@@ -11,9 +11,9 @@ After modeled price impact and settlement charges. The strategies were developed
 
 | Choice | P&L / year | Sharpe | ROC | Max drawdown | Worst day | Positive months |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **[Balanced](data/strategies/balanced/daily.csv)** | $2.05M | 4.29 | 79.2% | -7.6% | -$112K | 44 / 48 |
+| **[Balanced](data/strategies/balanced/daily.csv)** | $2.04M | 4.29 | 79.1% | -7.6% | -$112K | 44 / 48 |
 | **[Long](data/strategies/long/daily.csv)** | $2.25M | 3.91 | 74.3% | -6.1% | -$149K | 39 / 48 |
-| [Short](data/strategies/short/daily.csv) | $1.05M | 2.81 | 46.4% | -13.2% | -$216K | 39 / 48 |
+| [Short](data/strategies/short/daily.csv) | $1.05M | 2.80 | 46.4% | -13.2% | -$216K | 39 / 48 |
 
 P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured against modeled funding. The first two rows led the ranking at the original selection date.
 
@@ -21,11 +21,11 @@ P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured aga
 
 ## Trading P&L by year
 
-| Choice | 2023 | 2024 | 2025 | 2026 to Dec 29 | Total |
+| Choice | 2023 | 2024 | 2025 | 2026 to Dec 30 | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Balanced | $1,133,002 | $2,141,918 | $1,652,712 | $3,250,180 | $8,177,812 |
-| Long | $1,082,422 | $2,088,648 | $1,559,665 | $4,282,931 | $9,013,665 |
-| Short | $506,771 | $1,354,367 | $1,228,658 | $1,120,618 | $4,210,415 |
+| Balanced | $1,133,002 | $2,141,918 | $1,652,712 | $3,250,502 | $8,178,134 |
+| Long | $1,082,422 | $2,088,648 | $1,559,665 | $4,283,417 | $9,014,152 |
+| Short | $506,771 | $1,354,367 | $1,228,658 | $1,120,989 | $4,210,786 |
 
 Dollar results cover only the dates shown. Individual years are not annualized.
 
